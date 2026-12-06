@@ -4,6 +4,8 @@ Reconcile structured bank statement rows against bookkeeping ledger rows before 
 
 The stateless MCP server is at `/mcp`. Its `audit_bank_ledger_preview` tool is a free trial for up to 10 statement and 10 ledger rows. Full audits cost 0.04 USDC on Base through x402 at `POST /v1/audit`; Stripe Checkout is available by MCP for CAD $0.50 when `STRIPE_SECRET_KEY` is configured, or through `POST /v1/stripe-checkout` and `POST /v1/stripe-result`. The payment page also lists ETH/EVM, Bitcoin, Interac e-Transfer, and PayPal arrangements.
 
+The private ChatGPT plugin package source is in [`chatgpt-plugin/`](chatgpt-plugin/). It connects to the production `/mcp` endpoint and includes an audit workflow skill.
+
 ## Input conventions
 
 - Use ISO `YYYY-MM-DD` dates and three-letter ISO currency codes.

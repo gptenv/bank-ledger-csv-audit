@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "bank-ledger-csv-audit": {
+      "type": "streamable-http",
+      "url": "https://bank-ledger-csv-audit.defcronyke.workers.dev/mcp",
+      "headers": {}
+    }
+  }
+}

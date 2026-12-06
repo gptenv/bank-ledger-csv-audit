@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": { "email": "defcronyke@eternalvoid.net", "name": "Jeremy Carter" },
+  "description": "Reconcile bank statement CSV rows with bookkeeping ledger rows and flag balance errors, unmatched transactions, duplicates, and ambiguous matches.",
+  "extensions": { "com.openai": { "interface": {
+    "capabilities": ["MCP"],
+    "category": "Finance",
+    "defaultPrompt": "Reconcile these bank statement rows with my ledger and explain any balance errors or transactions that need review.",
+    "developerName": "Jeremy Carter",
+    "displayName": "Bank Ledger CSV Audit",
+    "longDescription": "Check structured bank statement and ledger rows before import or period close. The free preview handles up to 10 rows on each side. Full audits verify opening-to-closing and running balances, match transactions with configurable date and amount tolerances, and report unmatched, duplicate, or ambiguous rows. The service does not connect to bank accounts, read PDFs, categorize transactions, or retain submitted rows. It flags weak matches for human review.",
+    "shortDescription": "Reconcile bank ledger rows"
+  } } },
+  "name": "bank-ledger-csv-audit",
+  "version": "0.1.0"
+}
